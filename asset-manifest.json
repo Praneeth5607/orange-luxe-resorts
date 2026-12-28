@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/orange-luxe-resorts/static/css/main.cc03e661.css",
-    "main.js": "/orange-luxe-resorts/static/js/main.34550043.js",
+    "main.js": "/orange-luxe-resorts/static/js/main.5926fd51.js",
     "static/js/453.1a5265d7.chunk.js": "/orange-luxe-resorts/static/js/453.1a5265d7.chunk.js",
     "static/media/resort_img3.png": "/orange-luxe-resorts/static/media/resort_img3.7a6dd014b69210ac7559.png",
     "static/media/resort_img5.png": "/orange-luxe-resorts/static/media/resort_img5.24a4b3eb26f1ab5897e3.png",
@@ -25,11 +25,11 @@
     "static/media/aboutl.png": "/orange-luxe-resorts/static/media/aboutl.e77c44c8c18d09b3c20e.png",
     "index.html": "/orange-luxe-resorts/index.html",
     "main.cc03e661.css.map": "/orange-luxe-resorts/static/css/main.cc03e661.css.map",
-    "main.34550043.js.map": "/orange-luxe-resorts/static/js/main.34550043.js.map",
+    "main.5926fd51.js.map": "/orange-luxe-resorts/static/js/main.5926fd51.js.map",
     "453.1a5265d7.chunk.js.map": "/orange-luxe-resorts/static/js/453.1a5265d7.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.cc03e661.css",
-    "static/js/main.34550043.js"
+    "static/js/main.5926fd51.js"
   ]
 }
