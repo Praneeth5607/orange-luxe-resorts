@@ -1,0 +1,224 @@
+.login-container{
+    background-color: rgb(223, 218, 210);
+    border-radius: 15px;
+    width: min(550px, 90%);
+    min-height: 550px;
+    margin: 120px auto 40px auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    box-shadow: 1px 1px 10px rgb(167, 157, 157);
+}
+
+
+/* ---------- FORM ---------- */
+
+.login-container form{
+    width: 100%;
+    padding: 30px 50px;
+    box-sizing: border-box;
+}
+
+
+/* ---------- TITLE ---------- */
+
+.login-container .title{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.login-container .title > h1{
+    font-size: xx-large;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* ---------- INPUT FIELDS ---------- */
+
+.login-container .namefield,
+.login-container .passfield{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin: 25px 0 20px 0;
+}
+
+.login-container .namefield label,
+.login-container .passfield label{
+    width: 100%;
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    margin: 0 0 8px 0;
+}
+
+.login-container .namefield input,
+.login-container .passfield input{
+    width: 100%;
+    height: 48px;
+    padding: 10px 12px;
+    margin: 0;
+
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    outline: none;
+
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.login-container .namefield input:focus,
+.login-container .passfield input:focus{
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 4px rgba(13, 110, 253, 0.1);
+}
+
+
+/* ---------- FORGOT PASSWORD ---------- */
+
+.login-container .forgetPass{
+    width: 100%;
+    margin: 8px 0 0 0;
+}
+
+.login-container .forgetPass a{
+    text-decoration: none;
+    font-size: medium;
+}
+
+.login-container .forgetPass a:hover{
+    text-decoration: underline;
+}
+
+
+/* ---------- LOGIN BUTTON ---------- */
+
+.login-container .submit_btn{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 30px 0 0 0;
+}
+
+.login-container .submit_btn > button{
+    width: 70%;
+    height: 50px;
+
+    font-size: x-large;
+    font-weight: 600;
+    padding: 5px;
+
+    border-radius: 9px;
+    border: none;
+    outline: none;
+
+    color: rgb(234, 243, 236);
+    background-color: rgb(11, 224, 60);
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.login-container .submit_btn > button:hover{
+    cursor: pointer;
+    transform: scale(1.03);
+    box-shadow: 0 0 15px rgb(99, 221, 128);
+}
+
+
+/* ---------- REGISTER LINK ---------- */
+
+.login-container .register{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin: 30px 0 0 0;
+}
+
+.login-container .register span a{
+    text-decoration: none;
+}
+
+.login-container .register span a:hover{
+    text-decoration: underline;
+}
+
+
+/* ---------- TABLET ---------- */
+
+@media (max-width: 768px){
+
+    .login-container{
+        width: 90%;
+        margin-top: 100px;
+    }
+
+    .login-container form{
+        padding: 30px;
+    }
+}
+
+
+/* ---------- MOBILE ---------- */
+
+@media (max-width: 480px){
+
+    .login-container{
+        width: 92%;
+        min-height: auto;
+        margin-top: 90px;
+    }
+
+    .login-container form{
+        padding: 25px 20px;
+    }
+
+    .login-container .title{
+        margin-bottom: 30px;
+    }
+
+    .login-container .title > h1{
+        font-size: 28px;
+    }
+
+    .login-container .namefield input,
+    .login-container .passfield input{
+        height: 45px;
+        font-size: 15px;
+    }
+
+    .login-container .submit_btn > button{
+        width: 100%;
+        height: 48px;
+        font-size: 20px;
+    }
+
+    .login-container .register{
+        font-size: 14px;
+    }
+}
+
+
+/* ---------- SMALL MOBILE ---------- */
+
+@media (max-width: 350px){
+
+    .login-container form{
+        padding: 20px 15px;
+    }
+
+    .login-container .title > h1{
+        font-size: 25px;
+    }
+
+    .login-container .namefield input,
+    .login-container .passfield input{
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,212 @@
+.register-container {
+    background-color: rgb(223, 218, 210);
+    box-shadow: 1px 1px 10px rgb(167, 157, 157);
+    border-radius: 15px;
+
+    width: min(550px, 90%);
+
+    margin: 120px auto 40px auto;
+
+    display: flex;
+    justify-content: center;
+}
+
+.register-container form {
+    width: 100%;
+    padding: 30px 50px;
+    box-sizing: border-box;
+}
+
+.register-container .title {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 5px;
+}
+
+.register-container .title > h1 {
+    font-size: xx-large;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.register-container .sub_title {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.register-container .sub_title h3 {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.register-container .namefield,
+.register-container .passfield {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin: 25px 0 20px 0;
+}
+
+.register-container .namefield label,
+.register-container .passfield label {
+    width: 100%;
+
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+
+    margin: 0 0 8px 0;
+}
+
+.register-container .namefield input,
+.register-container .passfield input {
+    width: 100%;
+    height: 48px;
+
+    padding: 10px 12px;
+    margin: 0;
+
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+
+    outline: none;
+
+    font-size: 16px;
+
+    box-sizing: border-box;
+}
+
+.register-container .namefield input:focus,
+.register-container .passfield input:focus {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 4px rgba(13, 110, 253, 0.1);
+}
+
+.register-container .alertEmail,
+.register-container .alertEmail1 {
+    color: red;
+
+    margin: 5px 0 0 0;
+
+    font-size: 14px;
+}
+
+.register-container .submit_btn {
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 30px 0 0 0;
+}
+
+.register-container .submit_btn > button {
+    width: 70%;
+    height: 50px;
+
+    font-size: x-large;
+    font-weight: 600;
+
+    padding: 5px;
+
+    border-radius: 9px;
+    border: none;
+    outline: none;
+
+    color: rgb(234, 243, 236);
+    background-color: rgb(11, 224, 60);
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.register-container .submit_btn > button:hover {
+    cursor: pointer;
+
+    transform: scale(1.03);
+
+    box-shadow: 0 0 15px rgb(99, 221, 128);
+}
+
+
+/* Tablet */
+
+@media (max-width: 768px) {
+
+    .register-container {
+        width: 90%;
+        margin-top: 100px;
+    }
+
+    .register-container form {
+        padding: 30px;
+    }
+}
+
+
+/* Mobile */
+
+@media (max-width: 480px) {
+
+    .register-container {
+        width: 92%;
+        margin-top: 90px;
+    }
+
+    .register-container form {
+        padding: 25px 20px;
+    }
+
+    .register-container .title > h1 {
+        font-size: 28px;
+    }
+
+    .register-container .sub_title {
+        font-size: 14px;
+    }
+
+    .register-container .namefield input,
+    .register-container .passfield input {
+        height: 45px;
+        font-size: 15px;
+    }
+
+    .register-container .submit_btn > button {
+        width: 100%;
+        height: 48px;
+        font-size: 20px;
+    }
+
+    .register-container .alertEmail,
+    .register-container .alertEmail1 {
+        font-size: 12px;
+    }
+}
+
+
+/* Small Mobile */
+
+@media (max-width: 350px) {
+
+    .register-container {
+        width: 94%;
+    }
+
+    .register-container form {
+        padding: 20px 15px;
+    }
+
+    .register-container .title > h1 {
+        font-size: 25px;
+    }
+
+    .register-container .sub_title {
+        font-size: 13px;
+    }
+
+    .register-container .namefield input,
+    .register-container .passfield input {
+        font-size: 14px;
+    }
+}

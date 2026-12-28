@@ -1,0 +1,475 @@
+/* =========================
+   GLOBAL
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   HERO / COVER PAGE
+========================= */
+
+.home-container {
+    width: 100%;
+    height: 100vh;
+    min-height: 600px;
+    position: relative;
+    overflow: hidden;
+}
+
+.home-container > img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* =========================
+   HERO CONTENT
+========================= */
+
+.home-content {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+    
+    width: 90%;
+    max-width: 1200px;
+
+    text-align: center;
+    color: white;
+}
+
+
+/* =========================
+   MAIN HEADING
+========================= */
+
+.heading {
+    font-family: serif;
+
+    /*
+       Keeps "Find Your Bliss"
+       on ONE LINE on laptop/desktop
+    */
+    white-space: nowrap;
+
+    font-size: clamp(40px, 5vw, 50px);
+}
+
+.heading h1 {
+    font-weight: 200;
+    margin: 0;
+}
+
+
+.caption {
+    font-family: sans-serif;
+
+    font-size: clamp(10px, 1.5vw, 25px);
+
+    padding: 10px;
+    margin: 15px 0;
+}
+
+
+
+.explore-btn {
+    margin-top: 35px;
+}
+
+.explore-btn a button {
+    border: 1px solid #000;
+    border-radius: 25px;
+
+    padding: 15px 25px;
+
+    font-family: Arial, sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+
+    color: rgb(25, 25, 25);
+    background-color: white;
+
+    cursor: pointer;
+}
+
+.explore-btn a button:hover {
+    text-decoration: underline;
+
+    transform: scale(1.05);
+
+    background-color: #000;
+    color: wheat;
+
+    box-shadow: 2px 4px 50px rgb(150, 57, 57);
+
+    transition: transform 100ms;
+}
+
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.home-about {
+    width: 100%;
+    min-height: 60vh;
+
+    display: flex;
+
+    background-color: lightgray;
+}
+
+
+/* =========================
+   ABOUT LEFT
+========================= */
+
+.home-l {
+    width: 50%;
+    padding: 70px;
+
+    color: rgb(56, 54, 51);
+}
+
+.home-l h1 {
+    font-family: serif;
+
+    font-size: clamp(45px, 5vw, 75px);
+
+    margin: 0;
+}
+
+.home-l h4 {
+    font-family: sans-serif;
+
+    font-size: clamp(18px, 2vw, 25px);
+
+    margin-top: 10px;
+    padding-left: 5px;
+}
+
+
+/* =========================
+   ABOUT RIGHT
+========================= */
+
+.home-r {
+    width: 50%;
+
+    color: rgb(56, 54, 51);
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+}
+
+.home-r .about-story {
+    width: 80%;
+
+    margin: 30px 0;
+    padding: 0;
+
+    font-size: clamp(16px, 1.5vw, 20px);
+}
+
+.home-r .about-story p {
+    line-height: 1.7;
+    font-family: sans-serif;
+}
+
+.home-r button {
+    padding: 15px 30px;
+
+    font-family: serif;
+    font-size: 20px;
+
+    border-radius: 25px;
+
+    background-color: whitesmoke;
+
+    box-shadow: 2px 4px 50px rgb(165, 161, 161);
+
+    border: none;
+
+    cursor: pointer;
+}
+
+.home-r button:hover {
+    text-decoration: underline;
+
+    transform: scale(1.05);
+
+    background-color: #000;
+    color: wheat;
+
+    cursor: pointer;
+
+    box-shadow: 2px 4px 50px rgb(150, 57, 57);
+
+    transition: transform 100ms;
+}
+
+
+/* =====================================================
+   LAPTOP
+   769px - 1200px
+===================================================== */
+
+@media (max-width: 1200px) {
+
+    .home-content {
+        width: 95%;
+    }
+
+    .heading {
+        font-size: clamp(42px, 6vw, 70px);
+    }
+
+    .home-l {
+        padding: 50px;
+    }
+
+}
+
+
+/* =====================================================
+   TABLET
+   481px - 768px
+===================================================== */
+
+@media (max-width: 768px) {
+
+    /* HERO */
+
+    .home-container {
+        height: 100vh;
+        min-height: 600px;
+    }
+
+    .home-container > img {
+        object-position: center;
+    }
+
+    .home-content {
+        width: 94%;
+    }
+
+    .heading {
+        /*
+           Allow heading to fit tablet width
+        */
+        white-space: nowrap;
+        font-size: clamp(38px, 4vw, 60px);
+    }
+
+    .caption {
+        font-size: 18px;
+    }
+
+    .explore-btn {
+        margin-top: 30px;
+    }
+
+
+    /* ABOUT */
+
+    .home-about {
+        flex-direction: column;
+    }
+
+    .home-l {
+        width: 100%;
+        padding: 50px 30px;
+        text-align: center;
+    }
+
+    .home-l h1 {
+        font-size: 55px;
+    }
+
+    .home-l h4 {
+        font-size: 20px;
+    }
+
+    .home-r {
+        width: 100%;
+        padding: 20px 30px 50px;
+    }
+
+    .home-r .about-story {
+        width: 100%;
+        margin: 20px 0;
+        font-size: 17px;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+   321px - 480px
+===================================================== */
+
+@media (max-width: 480px) {
+
+    /* HERO */
+
+    .home-container {
+        height: 100svh;
+        min-height: 550px;
+    }
+
+    .home-container > img {
+        object-position: center;
+    }
+
+    .home-content {
+        width: 94%;
+    }
+
+
+    /*
+       On phones the text needs to be
+       slightly smaller but still ONE LINE.
+    */
+
+    .heading {
+        white-space: nowrap;
+        font-size: 7vw;
+        letter-spacing: -1px;
+    }
+
+    .heading h1 {
+        margin: 0;
+    }
+
+
+    .caption {
+        font-size: 16px;
+        padding: 5px;
+        margin-top: 15px;
+    }
+
+
+    .explore-btn {
+        margin-top: 25px;
+    }
+
+    .explore-btn a button {
+        padding: 12px 22px;
+        font-size: 15px;
+    }
+
+
+    /* ABOUT */
+
+    .home-about {
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    .home-l {
+        width: 100%;
+        padding: 45px 20px;
+    }
+
+    .home-l h1 {
+        font-size: 42px;
+    }
+
+    .home-l h4 {
+        font-size: 17px;
+    }
+
+    .home-r {
+        width: 100%;
+        padding: 20px 20px 45px;
+    }
+
+    .home-r .about-story {
+        width: 100%;
+        margin: 15px 0 25px;
+        font-size: 16px;
+    }
+
+    .home-r .about-story p {
+        line-height: 1.6;
+    }
+
+    .home-r button {
+        font-size: 17px;
+        padding: 13px 25px;
+    }
+
+}
+
+
+/* =====================================================
+   VERY SMALL PHONES
+   320px and below
+===================================================== */
+
+@media (max-width: 320px) {
+
+    .home-container {
+        min-height: 500px;
+    }
+
+    .home-content {
+        width: 96%;
+    }
+
+    .heading {
+        /*
+           9vw would still be too large on
+           very small phones.
+        */
+        font-size: 8vw;
+        letter-spacing: -1.5px;
+    }
+
+    .caption {
+        font-size: 14px;
+    }
+
+    .explore-btn a button {
+        padding: 10px 18px;
+        font-size: 14px;
+    }
+
+    .home-l {
+        padding: 35px 15px;
+    }
+
+    .home-l h1 {
+        font-size: 36px;
+    }
+
+    .home-r {
+        padding: 15px 15px 35px;
+    }
+
+}

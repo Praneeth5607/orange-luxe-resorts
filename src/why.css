@@ -1,0 +1,227 @@
+/* =========================
+   WHY SECTION
+========================= */
+
+.why-container {
+    width: 100%;
+    padding: 40px 5%;
+
+    display: flex;
+    flex-direction: column;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   HEADING
+========================= */
+
+.why-head {
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 0;
+    margin: 0 0 30px 0;
+}
+
+.why-container h1 {
+    font-size: clamp(35px, 4vw, 50px);
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.why-container p {
+    font-size: clamp(16px, 2vw, 20px);
+    padding: 0;
+    margin: 0;
+}
+
+
+/* =========================
+   IMAGE CONTAINER
+========================= */
+
+.why-imgs {
+    width: 100%;
+
+    display: flex;
+    flex-direction: row;
+
+    gap: 30px;
+
+    height: auto;
+}
+
+
+/* =========================
+   IMAGE CARD
+========================= */
+
+.why-img {
+    width: calc((100% - 60px) / 3);
+
+    display: flex;
+    flex-direction: column;
+
+    height: auto;
+
+    padding: 0;
+
+    font-family: sans-serif;
+
+    min-width: 0;
+}
+
+
+/* =========================
+   IMAGE
+========================= */
+
+.why-img1 {
+    width: 100%;
+    height: 300px;
+
+    overflow: hidden;
+}
+
+.why-img1 img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+}
+
+
+/* =========================
+   DESCRIPTION
+========================= */
+
+.why-img-des {
+    font-family: serif;
+
+    margin-top: 15px;
+}
+
+.why-img-des span {
+    display: block;
+
+    font-size: 25px;
+
+    padding: 0;
+}
+
+.why-img-des p {
+    font-size: larger;
+
+    padding: 0;
+    margin-top: 10px;
+
+    line-height: 1.5;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .why-container {
+        padding: 35px 4%;
+    }
+
+    .why-imgs {
+        gap: 20px;
+    }
+
+    .why-img {
+        width: calc((100% - 40px) / 3);
+    }
+
+    .why-img1 {
+        height: 240px;
+    }
+
+    .why-img-des span {
+        font-size: 21px;
+    }
+
+    .why-img-des p {
+        font-size: 16px;
+    }
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 700px) {
+
+    .why-container {
+        padding: 30px 20px;
+    }
+
+    .why-head {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 10px;
+
+        margin-bottom: 25px;
+    }
+
+    .why-imgs {
+        flex-direction: column;
+
+        gap: 35px;
+    }
+
+    .why-img {
+        width: 100%;
+    }
+
+    .why-img1 {
+        height: 250px;
+    }
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 480px) {
+
+    .why-container {
+        padding: 25px 15px;
+    }
+
+    .why-container h1 {
+        font-size: 34px;
+    }
+
+    .why-container p {
+        font-size: 16px;
+    }
+
+    .why-img1 {
+        height: 220px;
+    }
+
+    .why-img-des span {
+        font-size: 22px;
+    }
+
+    .why-img-des p {
+        font-size: 15px;
+    }
+}
