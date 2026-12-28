@@ -1,0 +1,35 @@
+{
+  "files": {
+    "main.css": "/orange-luxe-resorts/static/css/main.cc03e661.css",
+    "main.js": "/orange-luxe-resorts/static/js/main.6f1ac5c7.js",
+    "static/js/453.4e08cd8a.chunk.js": "/orange-luxe-resorts/static/js/453.4e08cd8a.chunk.js",
+    "static/media/resort_img3.png": "/orange-luxe-resorts/static/media/resort_img3.7a6dd014b69210ac7559.png",
+    "static/media/resort_img5.png": "/orange-luxe-resorts/static/media/resort_img5.24a4b3eb26f1ab5897e3.png",
+    "static/media/resort_img4.png": "/orange-luxe-resorts/static/media/resort_img4.73a39038b454232a93d4.png",
+    "static/media/resort_img2.png": "/orange-luxe-resorts/static/media/resort_img2.a48cfa541c87b3e901c1.png",
+    "static/media/resort_img1.png": "/orange-luxe-resorts/static/media/resort_img1.5be0759ef51421135b8d.png",
+    "static/media/aboutr.png": "/orange-luxe-resorts/static/media/aboutr.e12f851b7a2b2153d7ba.png",
+    "static/media/why_img4.png": "/orange-luxe-resorts/static/media/why_img4.8f9f8dac2055eded22dc.png",
+    "static/media/resort_img10.png": "/orange-luxe-resorts/static/media/resort_img10.00dd8e9b3db1845bfe25.png",
+    "static/media/why_img1.png": "/orange-luxe-resorts/static/media/why_img1.9113e19a0208d49768a5.png",
+    "static/media/resort_img12.png": "/orange-luxe-resorts/static/media/resort_img12.9a29dcdbdf32d2c8e9a4.png",
+    "static/media/resort_img6.png": "/orange-luxe-resorts/static/media/resort_img6.f3b225e4887237bb9e55.png",
+    "static/media/logo1.png": "/orange-luxe-resorts/static/media/logo1.242db5bb3f1f17e7d82d.png",
+    "static/media/why_img2.png": "/orange-luxe-resorts/static/media/why_img2.fd2f1184bf77ee8bd0f0.png",
+    "static/media/resort_img11.png": "/orange-luxe-resorts/static/media/resort_img11.70993a27f4e597f51226.png",
+    "static/media/resort_img9.png": "/orange-luxe-resorts/static/media/resort_img9.1962e94d402f4a627070.png",
+    "static/media/resort_img8.png": "/orange-luxe-resorts/static/media/resort_img8.2d01203462dd6df027bd.png",
+    "static/media/resort_img7.png": "/orange-luxe-resorts/static/media/resort_img7.6cb869a77edb3bd61ee6.png",
+    "static/media/why_img3.png": "/orange-luxe-resorts/static/media/why_img3.b3918b7f0b0a9a99417c.png",
+    "static/media/coverpage.jpeg": "/orange-luxe-resorts/static/media/coverpage.a92c1837b1018ecbc388.jpeg",
+    "static/media/aboutl.png": "/orange-luxe-resorts/static/media/aboutl.e77c44c8c18d09b3c20e.png",
+    "index.html": "/orange-luxe-resorts/index.html",
+    "main.cc03e661.css.map": "/orange-luxe-resorts/static/css/main.cc03e661.css.map",
+    "main.6f1ac5c7.js.map": "/orange-luxe-resorts/static/js/main.6f1ac5c7.js.map",
+    "453.4e08cd8a.chunk.js.map": "/orange-luxe-resorts/static/js/453.4e08cd8a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cc03e661.css",
+    "static/js/main.6f1ac5c7.js"
+  ]
+}
