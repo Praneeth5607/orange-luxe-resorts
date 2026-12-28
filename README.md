@@ -1,70 +1,123 @@
-# Getting Started with Create React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# 🏨 Orange Luxe – Luxury Hotel & Resort Website
 
-## Available Scripts
+**Orange Luxe** is a responsive luxury hotel and resort website developed using React.js. It provides an elegant interface where visitors can explore hotel information, view resort galleries, and interact with a hotel booking interface.
 
-In the project directory, you can run:
+## 🌐 Live Demo
 
-### `npm start`
+🔗 **[Visit Orange Luxe Website](https://praneeth5607.github.io/orange-luxe-resorts/)**
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 📌 About the Project
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Orange Luxe is a frontend web application designed to deliver a modern and user-friendly hospitality experience. The website features an attractive design, smooth navigation, and responsive layouts for desktop, tablet, and mobile devices.
 
-### `npm test`
+## ✨ Features
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- 🏠 **Home Page** – Attractive landing page with a luxury resort theme.
+- ℹ️ **About Page** – Information about the hotel and its services.
+- 🖼️ **Gallery** – Visual showcase of hotel and resort experiences.
+- 📅 **Book Now** – Booking interface with check-in, check-out, guest, and room selection.
+- 🔐 **Login Page** – User login interface.
+- 📩 **Contact Us** – Contact page for visitor enquiries.
+- 📱 **Responsive Navigation** – Desktop navigation and mobile hamburger menu.
+- 💻 **Responsive Design** – Optimized layouts for different screen sizes.
 
-### `npm run build`
+## 🛠️ Technologies Used
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- React Router
+- npm
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 📂 Project Structure
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```text
+orange-luxe/
+│
+├── public/
+│
+├── src/
+│   ├── assets/
+│   │   ├── images/
+│   │   └── resort_images/
+│   │
+│   ├── navbar.js
+│   ├── navbar.css
+│   ├── about.js
+│   ├── book_now.js
+│   ├── book_now.css
+│   ├── App.js
+│   └── index.js
+│
+├── package.json
+├── package-lock.json
+└── README.md
+```
 
-### `npm run eject`
+*Note: This is an illustrative structure. Actual files may vary.*
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 🚀 Installation and Setup
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Follow these steps to run the project locally.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### 1. Clone the Repository
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+git clone https://github.com/Praneeth5607/orange-luxe-resorts
+```
 
-## Learn More
+### 2. Navigate to the Project Directory
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```bash
+cd orange-luxe-resorts
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### 3. Install Dependencies
 
-### Code Splitting
+```bash
+npm install
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### 4. Start the Development Server
 
-### Analyzing the Bundle Size
+```bash
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Open your browser and visit:
 
-### Making a Progressive Web App
+```text
+http://localhost:3000
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 📱 Responsive Design
 
-### Advanced Configuration
+Orange Luxe is designed to work across different devices:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+- Desktop
+- Laptop
+- Tablet
+- Mobile Phones
 
-### Deployment
+## ⚠️ Project Status
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+This project currently focuses on frontend development. The booking interface is a UI implementation and is not yet connected to a live booking API or backend reservation system.
 
-### `npm run build` fails to minify
+## 🔮 Future Enhancements
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Backend integration for hotel reservations.
+- User authentication and registration.
+- Database integration for booking management.
+- Real-time room availability checking.
+- Online payment gateway integration.
+- Admin dashboard for hotel management.
+
+## 👨‍💻 Developer
+
+**Praneeth Tatipalli**
+
+## 📄 License
+
+This project is developed for educational and portfolio purposes.
